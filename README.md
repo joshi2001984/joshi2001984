@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:a85241,100:e0907f&height=220&section=header&text=Your%20Name&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=MERN%20Stack%20Developer%20%E2%80%A2%20Web%20and%20Mobile&descSize=20&descAlignY=58&animation=fadeIn" alt="Maya" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:a85241,100:e0907f&height=220&section=header&text=MAYA%20&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=MERN%20Stack%20Developer%20%E2%80%A2%20Web%20and%20Mobile&descSize=20&descAlignY=58&animation=fadeIn" alt="Maya" />
  
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1200&color=E0907F&center=true&vCenter=true&width=600&lines=I+build+web+and+mobile+apps;from+the+database+to+the+screen;Next.js+%C2%B7+React+Native+%C2%B7+Node.js+%C2%B7+MySQL;Always+learning+new+things" alt="Typing SVG" />
@@ -66,7 +66,7 @@
 |---|---|---|
 | Tripo | A travel website that generates personalized itineraries based on user journey details. | Next.js, MySQL |
 | Foodie |  A restaurant website where users can explore menus and book tables online. | Next.js, MySQL |
-| Blood Donation Management | A modern animated UI project with responsive layouts and smooth transitions. | Nextjs|
+| Hyve AI | A modern animated UI project with responsive layouts and smooth transitions. | Nextjs|
 
 
 </details>
@@ -93,6 +93,16 @@
   <img src="https://img.shields.io/badge/OpenAI_Codex-412991?style=for-the-badge" alt="OpenAI Codex" />
   <img src="https://img.shields.io/badge/Google_Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Antigravity" />
 </p>
+
+## 📬 Contact & Connect
+
+Developed with passion by **Maya** — *Full Stack MERN & Next.js Developer*.
+
+- 🌐 **Portfolio:** [MayaJoshi](https://portfolio-six-lake-19.vercel.app/)
+- 💻 **GitHub:** [@joshi2001984](https://github.com/joshi2001984)
+- 💼 **LinkedIn:** [Connect on LinkedIn](https://www.linkedin.com/in/maya-joshi-416400254/)
+
+---
  
  
 ## 📈 GitHub analytics
@@ -105,6 +115,7 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=joshi2001984&background=0D1117&border=30363D&stroke=30363D&ring=E0907F&fire=A85241&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=E0907F&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak" />
 </p>
+
  
  
 <p align="center"><i>Thanks for stopping by ✨</i></p>
