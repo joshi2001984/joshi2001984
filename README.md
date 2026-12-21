@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 -->
 <!-- Replace YOUR_USERNAME, Your Name, your-linkedin, your email and the GIF link -->
  
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:6f3a33,100:96635a&text=Your%20Name&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20Web%20and%20Mobile&descSize=20&descAlignY=60" alt="Header banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:6f3a33,100:e08e79&text=Your%20Name&fontColor=ffffff&fontSize=60&animation=fadeIn" />
  
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3000&pause=800&color=E08E79&center=true&vCenter=true&width=600&lines=From+the+database+to+the+UI;I+build+web+and+mobile+apps;Always+learning+new+things" alt="Typing animation" />
