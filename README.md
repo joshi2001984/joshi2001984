@@ -5,7 +5,7 @@
 </p>
  
 <p align="center">
-  <a href="https://www.linkedin.com/in/maya-joshi-416400254/"><img src="https://img.shields.io/badge/LinkedIn-maya-joshi-416400254-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+ <a href="https://www.linkedin.com/in/maya-joshi-416400254/"><img src="https://img.shields.io/badge/LinkedIn-maya--joshi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:joshimaya984@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-A85241?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=joshi2001984&label=Profile%20views&color=e0907f&style=for-the-badge" alt="Profile views" />
 </p>
