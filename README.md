@@ -1,11 +1,11 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:a85241,100:e0907f&height=220&section=header&text=MAYA%20&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=MERN%20Stack%20Developer%20%E2%80%A2%20Web%20and%20Mobile&descSize=20&descAlignY=58&animation=fadeIn" alt="Maya" />
  
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1200&color=E0907F&center=true&vCenter=true&width=600&lines=I+build+web+and+mobile+apps;from+the+database+to+the+screen;Next.js+%C2%B7+React+Native+%C2%B7+Node.js+%C2%B7+MySQL;Always+learning+new+things" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1200&color=E0907F&center=true&vCenter=true&width=600&lines=I+build+web+and+mobile+apps;from+the+database+to+the+screen;Next.js+%C2%B7+React+%C2%B7+Nextjs%C2%B7+Node.js+%C2%B7+MySQL+%C2%B7+MongoDB;Always+learning+new+things" alt="Typing SVG" />
 </p>
  
 <p align="center">
-  <a href="https://www.linkedin.com/in/maya-joshi-416400254/"><img src="https://img.shields.io/badge/LinkedIn-your-linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/maya-joshi-416400254/"><img src="https://img.shields.io/badge/LinkedIn-maya-joshi-416400254-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:joshimaya984@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-A85241?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=joshi2001984&label=Profile%20views&color=e0907f&style=for-the-badge" alt="Profile views" />
 </p>
@@ -99,8 +99,8 @@
 Developed with passion by **Maya** — *Full Stack MERN & Next.js Developer*.
 
 - 🌐 **Portfolio:** [MayaJoshi](https://portfolio-six-lake-19.vercel.app/)
-- 💻 **GitHub:** [@joshi2001984](https://github.com/joshi2001984)
-- 💼 **LinkedIn:** [Connect on LinkedIn](https://www.linkedin.com/in/maya-joshi-416400254/)
+- 💻 **GitHub:** [joshi2001984](https://github.com/joshi2001984)
+- 💼 **LinkedIn:** [Let's Connect](https://www.linkedin.com/in/maya-joshi-416400254/)
 
 ---
  
